@@ -1,0 +1,4 @@
+langgraph
+mcp<2
+chromadb
+pytest
